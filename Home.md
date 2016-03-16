@@ -9,7 +9,7 @@
  * client-client state comparision
  * commands
 1. Client interpolation
-1. JULI logging
+1. JULI logging instead of syso
 1. Intoduce PMD, or any other static analysis. Is it available on github?
 1. Network disconnect-reconnect handling
 
